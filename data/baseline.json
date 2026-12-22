@@ -1,0 +1,13 @@
+{
+    "OneDrive": "\"C:\\Users\\viren\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe\" /background",
+    "BingWallpaperDaemon": "C:\\Users\\viren\\AppData\\Local\\Temp\\bwpbf39e734-a400-4029-ac71-b75c7d7f39eb\\UnInstDaemon.exe",
+    "Steam": "\"D:\\Riot Games\\steam\\steam.exe\" -silent",
+    "EpicGamesLauncher": "\"D:\\EPIC\\Epic Games\\Launcher\\Portal\\Binaries\\Win64\\EpicGamesLauncher.exe\" -silent -launchcontext=boot",
+    "Discord": "\"C:\\Users\\viren\\AppData\\Local\\Discord\\Update.exe\" --processStart Discord.exe",
+    "RobloxPlayerBeta": "\"C:\\Program Files\\WindowsApps\\ROBLOXCorporation.RobloxGDK_2.751.1594.0_x64__55nm5eh3cm0pr\\RobloxPlayerBeta.exe\" --launch-to-tray",
+    "KuroWindows": "\"C:\\Users\\viren\\AppData\\Local\\KuroWindows\\current\\KuroWindows.exe\" --background",
+    "RiotClient": "D:\\Riot Games\\VALORANT\\Riot Client\\RiotClientServices.exe --launch-background-mode",
+    "GoogleUpdaterTaskUser160.0.8193.0": "\"C:\\Users\\viren\\AppData\\Local\\Google\\GoogleUpdater\\160.0.8193.0\\updater.exe\" --wake",
+    "Proton VPN": "C:\\Program Files\\Proton\\VPN\\ProtonVPN.Launcher.exe \"----ms-protocol:ms-encodedlaunch:App?ContractId=Windows.StartupTask&TaskId=Proton%20VPN\"",
+    "MicrosoftEdgeAutoLaunch_75F764D1C0B8786C66EE4AF30F2C25E7": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --no-startup-window --win-session-start"
+}
